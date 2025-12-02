@@ -1,1 +1,0 @@
-# explosive-stocks
